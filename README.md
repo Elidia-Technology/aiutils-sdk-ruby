@@ -1,8 +1,5 @@
 # AiUtils Ruby SDK
 
-> **Build v1.0.0** — download `aiutils-1.0.0.gem` from the [GitHub Release](https://github.com/Elidia-Technology/aiutils-sdk-ruby/releases/tag/v1.0.0). Registry publishing (RubyGems) is planned for a later stage.
-
-
 Ruby client for the [AiUtils Developer API](https://developer.aiutils.io). Uses [Faraday](https://lostisland.github.io/faraday/) for HTTP.
 
 ## Install
