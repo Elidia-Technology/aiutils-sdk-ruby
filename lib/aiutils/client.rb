@@ -55,6 +55,8 @@ module AiUtils
     attr_reader :rag
     # @return [Messages] the Anthropic Messages namespace.
     attr_reader :messages
+    # @return [Quantum] the quantum computing namespace.
+    attr_reader :quantum
 
     # @return [Internal::HttpTransport] the underlying HTTP transport (advanced use only).
     attr_reader :transport
@@ -96,6 +98,7 @@ module AiUtils
       @vault = Resources::Vault.new(@transport)
       @rag = Resources::Rag.new(@transport)
       @messages = Resources::Messages.new(@transport)
+      @quantum = Resources::Quantum.new(@transport)
 
       yield self if block_given?
     end
