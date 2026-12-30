@@ -4,8 +4,10 @@ Ruby client for the [AiUtils Developer API](https://developer.aiutils.io). Uses 
 
 ## Install
 
+> The gem is not published to RubyGems yet — install from the GitHub source.
+
 ```ruby
-gem 'aiutils'
+gem 'aiutils', git: 'https://github.com/Elidia-Technology/aiutils-sdk-ruby'
 ```
 
 Then `bundle install`. Requires Ruby 3.0+.
